@@ -23,7 +23,7 @@ for (const file of files) {
     const idx = s.search(/^Neste artigo você encontrará:\s*$/m);
     const dl = s.search(/^## Download[^\n]*PDF[^\n]*$/m);
     const on = s.search(/^## Responda[^\n]*Online Gratuitamente\s*$/m);
-    assert(idx>0 && dl>idx && on>dl,'Estrutura inicial fora do padrão');
+    assert(dl>0 && on>dl && (idx===-1 || (idx>0 && dl>idx)),'Estrutura inicial fora do padrão');
     const restStart = s.slice(on+1).search(/^## /m);
     assert(restStart>=0,'Seção clínica não encontrada');
     const end = on+1+restStart;
@@ -39,9 +39,15 @@ for (const file of files) {
     const benefits = [...online.matchAll(/^\s*[-*]\s*✅\s*(.+)$/gm)].map(m=>m[1].trim()).filter(x=>!/gratuit|sem necessidade de cadastro/i.test(x));
     assert(benefits.length>=2,'Benefícios não reconhecidos');
     const quote = online.split('\n').filter(line=>line.startsWith('>')).join('\n');
-    const intro = s.slice(0,idx).replace(/^(import ScaleDownload[^\n]*\n)/m,"$1import ScaleOnlineCta from '@site/src/components/ScaleOnlineCta';\n");
+    const introEnd = idx===-1 ? dl : idx;
+    let intro = s.slice(0,introEnd).trimEnd().replace(/(?:\n---\s*)+$/,'').replace(/^(import ScaleDownload[^\n]*\n)/m,"$1import ScaleOnlineCta from '@site/src/components/ScaleOnlineCta';\n");
+    if (!intro.includes("import ScaleOnlineCta")) {
+      assert(/^import ScaleDownload[^\n]*$/m.test(downloadBlock),'Import não reconhecido');
+      assert(/^# /m.test(intro),'Título principal ausente');
+      intro = intro.replace(/^# /m,"import ScaleDownload from '@site/src/components/ScaleDownload';\nimport ScaleOnlineCta from '@site/src/components/ScaleOnlineCta';\n\n# ");
+    }
     assert(intro.includes("import ScaleOnlineCta"),'Import não reconhecido');
-    const index = trimRules(s.slice(idx,dl));
+    const index = idx===-1 ? '' : trimRules(s.slice(idx,dl));
     const oldHeading = online.split('\n')[0].replace(/^## /,'').trim();
     const oldId = oldHeading.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu,'').replace(/\s+/g,'-');
     const newTop = [
