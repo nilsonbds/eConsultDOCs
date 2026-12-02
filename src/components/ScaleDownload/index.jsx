@@ -30,7 +30,7 @@ function saveUsage(nome,email,promptCompleted){
  }catch{return false;}
 }
 
-export default function ScaleDownload({file,scale,label="Baixar escala em PDF"}){
+export default function ScaleDownload({file,scale,label="Baixar escala em PDF",secondary=false}){
  const {siteConfig}=useDocusaurusContext();
  const config=readLeadConfig(siteConfig.customFields);
  const [form,setForm]=useState({nome:"",email:""});
@@ -108,7 +108,7 @@ export default function ScaleDownload({file,scale,label="Baixar escala em PDF"})
   }
  }
  if(!showForm)return <>
-  <button type="button" className="button button--primary button--lg" onClick={handleButtonClick} disabled={loading}>📥 {loading?"Aguarde...":label}</button>
+  <button type="button" className={secondary?"button button--primary button--outline button--lg":"button button--primary button--lg"} onClick={handleButtonClick} disabled={loading}>📥 {loading?"Aguarde...":label}</button>
   {showFreeInvite&&<div className="scale-free-invite">
    <button type="button" className="scale-free-invite-close" onClick={()=>setShowFreeInvite(false)} aria-label="Fechar">×</button>
    <div className="scale-free-invite-icon">🎉</div>
