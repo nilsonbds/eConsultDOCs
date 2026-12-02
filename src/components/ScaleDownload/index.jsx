@@ -30,7 +30,7 @@ function saveUsage(nome,email,promptCompleted){
  }catch{return false;}
 }
 
-export default function ScaleDownload({file,scale,label="Baixar escala em PDF"}){
+export default function ScaleDownload({file,scale,label="Baixar escala em PDF",secondary=false}){
  const {siteConfig}=useDocusaurusContext();
  const config=readLeadConfig(siteConfig.customFields);
  const [form,setForm]=useState({nome:"",email:""});
@@ -108,7 +108,7 @@ export default function ScaleDownload({file,scale,label="Baixar escala em PDF"})
   }
  }
  if(!showForm)return <>
-  <button type="button" className="button button--primary button--lg" onClick={handleButtonClick} disabled={loading}>📥 {loading?"Aguarde...":label}</button>
+  <button type="button" className={secondary?"button button--primary button--outline button--lg":"button button--primary button--lg"} onClick={handleButtonClick} disabled={loading}>📥 {loading?"Aguarde...":label}</button>
   {showFreeInvite&&<div className="scale-free-invite">
    <button type="button" className="scale-free-invite-close" onClick={()=>setShowFreeInvite(false)} aria-label="Fechar">×</button>
    <div className="scale-free-invite-icon">🎉</div>
@@ -141,6 +141,6 @@ export default function ScaleDownload({file,scale,label="Baixar escala em PDF"})
     <button type="button" className="button button--secondary" disabled={loading} onClick={()=>{setShowForm(false);setAccepted(false);}}>Cancelar</button>
    </div>
   </form>
-  <small>Seus dados serão utilizados para registrar o acesso ao material. Comunicações promocionais dependem de autorização facultativa. Consulte a <a href="https://econsult.app.br/politica-de-privacidade">Política de Privacidade</a>.</small>
+  <small>Seus dados serão utilizados para registrar o acesso ao material. Comunicações promocionais dependem de autorização facultativa. Consulte a <a href="/docs/privacidade-condicoes-privacidade/politica-privacidade">Política de Privacidade</a>.</small>
  </div>;
 }
