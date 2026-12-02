@@ -1,6 +1,16 @@
-.card { border: 1px solid var(--ifm-color-primary); border-radius: 8px; padding: 1rem; margin-bottom: 1rem; background: var(--ifm-background-surface-color); border-left: 4px solid var(--ifm-color-primary); }
-.intro { margin-bottom: .5rem; }
-.benefits { margin-bottom: .75rem; }
-.note { font-size: .85rem; margin: .5rem 0 0; color: var(--ifm-font-color-secondary); }
+.card {
+  border: 1px solid var(--ifm-color-primary);
+  border-left-width: 4px;
+  border-radius: 8px;
+  padding: .85rem 1rem;
+  margin-bottom: 1rem;
+  background: color-mix(in srgb, var(--ifm-color-primary) 6%, var(--ifm-background-surface-color));
+}
+.card .intro { margin: 0 0 .55rem; font-weight: 500; }
+.card .benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem 1rem; list-style: none; padding: 0; margin: 0 0 .8rem; }
+.card .benefits li { display: flex; align-items: flex-start; gap: .45rem; margin: 0; font-size: .9rem; }
+.card .benefits li::before { content: "✓"; color: var(--ifm-color-primary); font-weight: 700; flex: none; }
+.card .note { font-size: .75rem; line-height: 1.45; margin: .55rem 0 0; color: var(--ifm-color-emphasis-700); }
 .card a { white-space: normal; max-width: 100%; }
+@media (max-width: 768px) { .card .benefits { grid-template-columns: 1fr; } }
 @media (max-width: 576px) { .card a { display: block; width: 100%; } }
