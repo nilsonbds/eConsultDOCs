@@ -1,0 +1,6 @@
+.card { border: 1px solid var(--ifm-color-primary); border-radius: 8px; padding: 1rem; margin-bottom: 1rem; background: var(--ifm-background-surface-color); border-left: 4px solid var(--ifm-color-primary); }
+.intro { margin-bottom: .5rem; }
+.benefits { margin-bottom: .75rem; }
+.note { font-size: .85rem; margin: .5rem 0 0; color: var(--ifm-font-color-secondary); }
+.card a { white-space: normal; max-width: 100%; }
+@media (max-width: 576px) { .card a { display: block; width: 100%; } }
