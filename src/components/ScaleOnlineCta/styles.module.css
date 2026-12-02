@@ -14,3 +14,12 @@
 .card a { white-space: normal; max-width: 100%; }
 @media (max-width: 768px) { .card .benefits { grid-template-columns: 1fr; } }
 @media (max-width: 576px) { .card a { display: block; width: 100%; } }
+
+.freeInvite { margin: 1.25rem 0; padding: .8rem 1rem; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 8px; background: var(--ifm-background-surface-color); font-size: .9rem; }
+.freeInvite p { margin: .25rem 0 .4rem; }
+.freeInvite a { font-weight: 600; }
+.articleIndex { margin: 1rem 0; }
+.articleIndex p { margin: 0 0 .5rem; font-weight: 500; }
+.articleIndex ul { list-style: none; padding: 0; margin: 0; }
+.articleIndex li { display: flex; gap: .5rem; margin: .2rem 0; }
+.articleIndex li::before { content: "✓"; color: var(--ifm-color-primary); flex: none; }
