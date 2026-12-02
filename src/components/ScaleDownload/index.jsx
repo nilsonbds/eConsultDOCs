@@ -141,6 +141,6 @@ export default function ScaleDownload({file,scale,label="Baixar escala em PDF",s
     <button type="button" className="button button--secondary" disabled={loading} onClick={()=>{setShowForm(false);setAccepted(false);}}>Cancelar</button>
    </div>
   </form>
-  <small>Seus dados serão utilizados para registrar o acesso ao material. Comunicações promocionais dependem de autorização facultativa. Consulte a <a href="https://econsult.app.br/politica-de-privacidade">Política de Privacidade</a>.</small>
+  <small>Seus dados serão utilizados para registrar o acesso ao material. Comunicações promocionais dependem de autorização facultativa. Consulte a <a href="/docs/privacidade-condicoes-privacidade/politica-privacidade">Política de Privacidade</a>.</small>
  </div>;
 }
