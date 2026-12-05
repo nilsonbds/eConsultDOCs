@@ -122,9 +122,9 @@ A biblioteca reúne 13 recursos, organizados em quatro categorias. Consulte a do
 
 | Recurso | Tema |
 | --- | --- |
-| [EC-ERI](./020-processos-clinicos/010-ec-eri.mdx) | Insight clínico |
-| [EC-ERE](./020-processos-clinicos/020-ec-ere.mdx) | Regulação emocional |
-| [EC-EFC](./020-processos-clinicos/030-ec-efc.mdx) | Flexibilidade cognitiva |
+| [EC-ERI](./020-processos-clinicos/010-ec-eri.mdx) | Acompanhamento da Reflexão e do Autoconhecimento |
+| [EC-ERE](./020-processos-clinicos/020-ec-ere.mdx) | Acompanhamento das Experiências e da Regulação Emocional |
+| [EC-EFC](./020-processos-clinicos/030-ec-efc.mdx) | Acompanhamento de Perspectivas e Adaptações no Cotidiano |
 | [EC-EAF](./020-processos-clinicos/040-ec-eaf.mdx) | Acompanhamento da Autonomia Funcional |
 
 ### Gestão Clínica e Priorização
