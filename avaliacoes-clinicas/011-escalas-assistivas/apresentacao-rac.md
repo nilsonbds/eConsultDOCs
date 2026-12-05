@@ -22,15 +22,11 @@ Os Recursos de Acompanhamento Clínico (RAC) constituem uma proposta metodológi
 
 A proposta valoriza a singularidade da pessoa atendida, suas circunstâncias de vida, escolhas, necessidades, recursos e objetivos terapêuticos compartilhados. O recurso tecnológico não substitui o raciocínio clínico nem a relação terapêutica.
 
-:::note Revisão do catálogo
-A EC-EAF é o primeiro recurso revisado segundo esta proposta. Os outros 12 recursos encontram-se em processo de revisão; suas páginas e versões anteriores não devem ser entendidas como já adequadas à metodologia descrita aqui. A revisão técnica profissional e a verificação do enquadramento de cada recurso permanecem necessárias.
-:::
-
 ## O que são os RAC?
 
 São roteiros estruturados de observação e registro clínico, organizados em eixos temáticos e itens que orientam a atenção do profissional para situações concretas discutidas no acompanhamento.
 
-Os RAC revisados não reivindicam mensuração de construtos psicológicos, propriedades psicométricas, normas populacionais ou pontos de corte clínicos validados. A organização em eixos é temática, e não resultado de análise fatorial.
+A metodologia dos RAC não reivindica mensuração de construtos psicológicos, propriedades psicométricas, normas populacionais ou pontos de corte clínicos validados. A organização em eixos é temática, e não resultado de análise fatorial.
 
 ## Finalidades
 
@@ -50,7 +46,7 @@ Cada recurso deve apresentar referências pertinentes ao tema abordado, distingu
 
 ## RAC e testes psicológicos: diferenças de finalidade
 
-| Aspecto | Proposta dos RAC revisados | Testes psicológicos |
+| Aspecto | Proposta dos RAC | Testes psicológicos |
 | --- | --- | --- |
 | Finalidade | Organizar observações contextualizadas | Avaliar ou mensurar características psicológicas conforme finalidade do teste |
 | Estrutura | Eixos temáticos e itens de observação | Estrutura definida por desenvolvimento e estudos técnicos |
@@ -74,7 +70,7 @@ Quando houver dúvida sobre se determinado recurso configura teste psicológico,
 
 O eConsult adota como princípio não utilizar a denominação RAC para contornar exigências aplicáveis aos testes psicológicos.
 
-## Como utilizar os RAC revisados?
+## Como utilizar os RAC?
 
 1. Selecione o recurso de acordo com os objetivos do acompanhamento e a pertinência clínica.
 2. Defina um período de referência e considere situações concretas, relatos e observações pertinentes.
@@ -89,7 +85,7 @@ A periodicidade é definida pelo profissional, de acordo com a necessidade clín
 
 Os valores numéricos utilizados pelo sistema são operacionais. Médias, diferenças e gráficos não constituem medidas psicológicas nem demonstram isoladamente melhora, piora, gravidade, capacidade ou risco.
 
-Quando a interface genérica exibir uma indicação automática de evolução, ela deve ser entendida apenas como variação dos códigos registrados, não como conclusão clínica; a compatibilidade dessas apresentações com a proposta deve ser verificada na revisão de cada recurso.
+Quando a interface genérica exibir uma indicação automática de evolução, ela deve ser entendida apenas como variação dos códigos registrados, não como conclusão clínica.
 
 A análise deve privilegiar o conteúdo das observações e o contexto em que foram realizadas.
 
@@ -103,7 +99,7 @@ A análise deve privilegiar o conteúdo das observações e o contexto em que fo
 
 ## Catálogo dos recursos
 
-A biblioteca reúne 13 recursos, organizados em quatro categorias. Os nomes abaixo identificam os temas do catálogo; exceto a EC-EAF, a revisão de cada recurso ainda está pendente.
+A biblioteca reúne 13 recursos, organizados em quatro categorias. Consulte a documentação individual para conhecer a finalidade, as orientações de utilização e os limites de cada recurso.
 
 ### Processo Terapêutico
 
@@ -129,7 +125,7 @@ A biblioteca reúne 13 recursos, organizados em quatro categorias. Os nomes abai
 | [EC-ERI](./020-processos-clinicos/010-ec-eri.mdx) | Insight clínico |
 | [EC-ERE](./020-processos-clinicos/020-ec-ere.mdx) | Regulação emocional |
 | [EC-EFC](./020-processos-clinicos/030-ec-efc.mdx) | Flexibilidade cognitiva |
-| [EC-EAF](./020-processos-clinicos/040-ec-eaf.mdx) | Acompanhamento da Autonomia Funcional — versão piloto revisada |
+| [EC-EAF](./020-processos-clinicos/040-ec-eaf.mdx) | Acompanhamento da Autonomia Funcional |
 
 ### Gestão Clínica e Priorização
 
@@ -142,7 +138,7 @@ A biblioteca reúne 13 recursos, organizados em quatro categorias. Os nomes abai
 
 ### Os RAC são testes psicológicos?
 
-A proposta dos RAC revisados é a organização descritiva de observações, não a mensuração psicológica. O enquadramento de cada recurso depende de seu conteúdo e funcionamento efetivo, não apenas da denominação.
+A proposta dos RAC é a organização descritiva de observações, não a mensuração psicológica. O enquadramento de cada recurso depende de seu conteúdo e funcionamento efetivo, não apenas da denominação.
 
 ### Os RAC são aprovados pelo SATEPSI?
 
@@ -164,4 +160,4 @@ Não. A seleção de instrumentos, métodos e procedimentos pertinentes é respo
 - DE JONG, K. et al. Using progress feedback to improve outcomes and reduce drop-out, treatment duration, and deterioration: A multilevel meta-analysis. Clinical Psychology Review, 85, 102002, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33721605/).
 - Routine Outcome Monitoring (ROM) and Feedback: Research Review and Recommendations. Psychotherapy Research, 2023. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36931228/).
 
-**eConsult — Posicionamento institucional dos Recursos de Acompanhamento Clínico.** Documento sujeito a revisão técnica e atualização conforme a evolução do catálogo e das normas profissionais.
+**eConsult — Posicionamento institucional dos Recursos de Acompanhamento Clínico.**
