@@ -1,0 +1,167 @@
+---
+title: Recursos de Acompanhamento Clínico (RAC)
+sidebar_label: Apresentação dos RAC
+sidebar_position: -1
+slug: /escalas/escalas-assistivas
+description: "Conheça os Recursos de Acompanhamento Clínico do eConsult, sua metodologia de observação, finalidade, limites, relação com o CFP e SATEPSI e catálogo de recursos."
+keywords:
+  - recursos de acompanhamento clínico
+  - RAC
+  - acompanhamento psicológico
+  - observação clínica
+  - acompanhamento longitudinal
+  - SATEPSI
+  - eConsult
+---
+
+# Recursos de Acompanhamento Clínico (RAC)
+
+**Organizar observações. Compreender o contexto. Acompanhar o processo terapêutico.**
+
+Os Recursos de Acompanhamento Clínico (RAC) constituem uma proposta metodológica do eConsult destinada a auxiliar psicólogas e psicólogos na organização de informações obtidas durante o acompanhamento clínico, favorecendo a reflexão profissional, o registro de situações relevantes e a compreensão longitudinal do processo terapêutico.
+
+A proposta valoriza a singularidade da pessoa atendida, suas circunstâncias de vida, escolhas, necessidades, recursos e objetivos terapêuticos compartilhados. O recurso tecnológico não substitui o raciocínio clínico nem a relação terapêutica.
+
+:::note Revisão do catálogo
+A EC-EAF é o primeiro recurso revisado segundo esta proposta. Os outros 12 recursos encontram-se em processo de revisão; suas páginas e versões anteriores não devem ser entendidas como já adequadas à metodologia descrita aqui. A revisão técnica profissional e a verificação do enquadramento de cada recurso permanecem necessárias.
+:::
+
+## O que são os RAC?
+
+São roteiros estruturados de observação e registro clínico, organizados em eixos temáticos e itens que orientam a atenção do profissional para situações concretas discutidas no acompanhamento.
+
+Os RAC revisados não reivindicam mensuração de construtos psicológicos, propriedades psicométricas, normas populacionais ou pontos de corte clínicos validados. A organização em eixos é temática, e não resultado de análise fatorial.
+
+## Finalidades
+
+- Sistematizar observações e relatos relevantes ao acompanhamento;
+- Favorecer a reflexão sobre dificuldades, possibilidades e recursos;
+- Organizar registros de diferentes momentos do processo terapêutico;
+- Apoiar a discussão de objetivos e a revisão de estratégias de intervenção;
+- Contribuir para uma leitura contextualizada do acompanhamento clínico.
+
+## Fundamentação metodológica e científica
+
+A proposta combina registro estruturado de situações concretas, contextualização das informações, acompanhamento longitudinal e reflexão profissional. A literatura sobre acompanhamento sistemático e feedback em psicoterapia discute a importância de revisar informações ao longo do tratamento e utilizá-las no diálogo clínico.
+
+Estudos sobre monitoramento de resultados e feedback, como a meta-análise de de Jong e colaboradores (2021) e a revisão sobre Routine Outcome Monitoring (2023), fornecem referências para essa abordagem geral. Tais estudos frequentemente utilizam medidas padronizadas; **não constituem evidência de validade, eficácia ou propriedades psicométricas dos RAC do eConsult**.
+
+Cada recurso deve apresentar referências pertinentes ao tema abordado, distinguindo fundamentação teórica da validação de um instrumento específico.
+
+## RAC e testes psicológicos: diferenças de finalidade
+
+| Aspecto | Proposta dos RAC revisados | Testes psicológicos |
+| --- | --- | --- |
+| Finalidade | Organizar observações contextualizadas | Avaliar ou mensurar características psicológicas conforme finalidade do teste |
+| Estrutura | Eixos temáticos e itens de observação | Estrutura definida por desenvolvimento e estudos técnicos |
+| Respostas | Descrições de situações abordadas | Respostas e procedimentos conforme manual |
+| Valores numéricos | Códigos operacionais para organização dos registros, quando utilizados | Escores interpretados conforme evidências, normas e manual aplicáveis |
+| Interpretação | Descritiva, sem classificação clínica automatizada | Conforme fundamentação técnica e condições de uso |
+| Validação | Não reivindicada para os RAC | Evidências exigidas pelas normas aplicáveis |
+| Enquadramento | Depende da natureza e do funcionamento efetivos do recurso | Uso profissional privativo e sujeito às exigências do CFP/SATEPSI |
+
+A distinção não depende do nome do material nem exclusivamente da ausência de finalidade diagnóstica. Um instrumento que efetivamente mensure características psicológicas pode ser um teste psicológico independentemente da denominação comercial.
+
+## Relação com o CFP e o SATEPSI
+
+A Resolução CFP nº 31/2022 estabelece diretrizes para a avaliação psicológica e regulamenta o Sistema de Avaliação de Testes Psicológicos (SATEPSI).
+
+Em processos de avaliação psicológica, a resolução exige fontes fundamentais de informação e admite, conforme o contexto, recursos complementares que atendam aos requisitos científicos, éticos e profissionais pertinentes. O artigo 4º trata, entre outros, de técnicas e instrumentos não psicológicos respaldados pela literatura científica. A utilização de testes psicológicos deve respeitar as exigências regulamentares e as condições de uso aprovadas.
+
+A expressão RAC é uma classificação metodológica própria do eConsult, não uma categoria oficial do CFP. Este posicionamento não é parecer do Conselho, não equivale à aprovação pelo SATEPSI e não estabelece dispensa de avaliação regulamentar.
+
+Quando houver dúvida sobre se determinado recurso configura teste psicológico, o encaminhamento adequado é consultar o Conselho Regional de Psicologia (CRP), para eventual apreciação pelo CFP. A ausência de um instrumento nas listas do SATEPSI não demonstra, por si só, que seja não privativo.
+
+O eConsult adota como princípio não utilizar a denominação RAC para contornar exigências aplicáveis aos testes psicológicos.
+
+## Como utilizar os RAC revisados?
+
+1. Selecione o recurso de acordo com os objetivos do acompanhamento e a pertinência clínica.
+2. Defina um período de referência e considere situações concretas, relatos e observações pertinentes.
+3. Registre apenas informações suficientes, respeitando o contexto, as preferências e os recursos da pessoa atendida.
+4. Quando não houver informações suficientes ou um item não se aplicar, não presuma respostas. Se a interface exigir preenchimento integral, não conclua o registro estruturado e documente por outros meios.
+5. Examine os itens e seu contexto em conjunto com outras informações clínicas.
+6. Utilize registros sucessivos para reflexão e diálogo, sem transformar diferenças numéricas em conclusões automáticas sobre a pessoa.
+
+A periodicidade é definida pelo profissional, de acordo com a necessidade clínica.
+
+## Interpretação e acompanhamento longitudinal
+
+Os valores numéricos utilizados pelo sistema são operacionais. Médias, diferenças e gráficos não constituem medidas psicológicas nem demonstram isoladamente melhora, piora, gravidade, capacidade ou risco.
+
+Quando a interface genérica exibir uma indicação automática de evolução, ela deve ser entendida apenas como variação dos códigos registrados, não como conclusão clínica; a compatibilidade dessas apresentações com a proposta deve ser verificada na revisão de cada recurso.
+
+A análise deve privilegiar o conteúdo das observações e o contexto em que foram realizadas.
+
+## Limites e responsabilidade profissional
+
+- Os RAC não substituem entrevistas, anamnese, observações clínicas ou testes psicológicos quando pertinentes.
+- Não devem ser empregados para diagnosticar, estabelecer prognósticos ou fundamentar isoladamente decisões clínicas, periciais, administrativas ou de elegibilidade.
+- Não são ferramentas de triagem de urgência, predição de risco ou determinação de capacidade.
+- A necessidade de apoio não deve ser confundida com incapacidade ou falta de autonomia.
+- O profissional é responsável pela pertinência do uso, interpretação contextualizada, sigilo e documentação conforme as normas aplicáveis.
+
+## Catálogo dos recursos
+
+A biblioteca reúne 13 recursos, organizados em quatro categorias. Os nomes abaixo identificam os temas do catálogo; exceto a EC-EAF, a revisão de cada recurso ainda está pendente.
+
+### Processo Terapêutico
+
+| Recurso | Tema |
+| --- | --- |
+| [EC-ETE](./000-processo-terapeutico/000-ec-ete.mdx) | Engajamento terapêutico |
+| [EC-EAT](./000-processo-terapeutico/010-ec-eat.mdx) | Aliança terapêutica |
+| [EC-EPT](./000-processo-terapeutico/020-ec-ept.mdx) | Estágio do processo terapêutico |
+| [EC-EAC](./000-processo-terapeutico/030-ec-eac.mdx) | Adesão às intervenções |
+| [EC-ERF](./000-processo-terapeutico/040-ec-erf.mdx) | Responsividade ao tratamento |
+
+### Monitoramento Clínico
+
+| Recurso | Tema |
+| --- | --- |
+| [EC-ERA](./010-monitoramento-risco-clinico/010-ec-era.mdx) | Continuidade do acompanhamento e risco de abandono |
+| [EC-EDC](./010-monitoramento-risco-clinico/030-ec-edc.mdx) | Direção clínica |
+
+### Processos Clínicos
+
+| Recurso | Tema |
+| --- | --- |
+| [EC-ERI](./020-processos-clinicos/010-ec-eri.mdx) | Insight clínico |
+| [EC-ERE](./020-processos-clinicos/020-ec-ere.mdx) | Regulação emocional |
+| [EC-EFC](./020-processos-clinicos/030-ec-efc.mdx) | Flexibilidade cognitiva |
+| [EC-EAF](./020-processos-clinicos/040-ec-eaf.mdx) | Acompanhamento da Autonomia Funcional — versão piloto revisada |
+
+### Gestão Clínica e Priorização
+
+| Recurso | Tema |
+| --- | --- |
+| [EC-ECO](./030-gestao-clinica-e-priorizacao/010-ec-eco.mdx) | Complexidade do caso |
+| [EC-EPC](./030-gestao-clinica-e-priorizacao/020-ec-epc.mdx) | Prioridade clínica |
+
+## Perguntas frequentes
+
+### Os RAC são testes psicológicos?
+
+A proposta dos RAC revisados é a organização descritiva de observações, não a mensuração psicológica. O enquadramento de cada recurso depende de seu conteúdo e funcionamento efetivo, não apenas da denominação.
+
+### Os RAC são aprovados pelo SATEPSI?
+
+Este documento não reivindica aprovação pelo SATEPSI. Havendo dúvida quanto à natureza de determinado recurso, recomenda-se consultar o CRP.
+
+### É possível acompanhar registros ao longo do tempo?
+
+Sim. A organização longitudinal dos registros auxilia a reflexão, mas não estabelece, isoladamente, evidência de mudança clínica.
+
+### Os RAC substituem instrumentos validados?
+
+Não. A seleção de instrumentos, métodos e procedimentos pertinentes é responsabilidade profissional, respeitadas as normas vigentes.
+
+## Referências
+
+- CONSELHO FEDERAL DE PSICOLOGIA. Resolução CFP nº 31/2022. [Legislação oficial do SATEPSI](https://satepsi.cfp.org.br/legislacao.cfm).
+- CONSELHO FEDERAL DE PSICOLOGIA. [Perguntas frequentes — SATEPSI](https://satepsi.cfp.org.br/faq.cfm).
+- CONSELHO FEDERAL DE PSICOLOGIA. [Instrumentos não privativos](https://satepsi.cfp.org.br/testesNaoPrivativos.cfm).
+- DE JONG, K. et al. Using progress feedback to improve outcomes and reduce drop-out, treatment duration, and deterioration: A multilevel meta-analysis. Clinical Psychology Review, 85, 102002, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33721605/).
+- Routine Outcome Monitoring (ROM) and Feedback: Research Review and Recommendations. Psychotherapy Research, 2023. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36931228/).
+
+**eConsult — Posicionamento institucional dos Recursos de Acompanhamento Clínico.** Documento sujeito a revisão técnica e atualização conforme a evolução do catálogo e das normas profissionais.
