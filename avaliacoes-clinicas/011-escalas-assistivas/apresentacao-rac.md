@@ -105,11 +105,11 @@ A biblioteca reúne 13 recursos, organizados em quatro categorias. Consulte a do
 
 | Recurso | Tema |
 | --- | --- |
-| [EC-ETE](./000-processo-terapeutico/000-ec-ete.mdx) | Engajamento terapêutico |
-| [EC-EAT](./000-processo-terapeutico/010-ec-eat.mdx) | Aliança terapêutica |
-| [EC-EPT](./000-processo-terapeutico/020-ec-ept.mdx) | Estágio do processo terapêutico |
-| [EC-EAC](./000-processo-terapeutico/030-ec-eac.mdx) | Adesão às intervenções |
-| [EC-ERF](./000-processo-terapeutico/040-ec-erf.mdx) | Responsividade ao tratamento |
+| [EC-ETE](./000-processo-terapeutico/000-ec-ete.mdx) | Acompanhamento do Engajamento Terapêutico |
+| [EC-EAT](./000-processo-terapeutico/010-ec-eat.mdx) | Acompanhamento da Aliança Terapêutica |
+| [EC-EPT](./000-processo-terapeutico/020-ec-ept.mdx) | Acompanhamento do Processo Terapêutico |
+| [EC-EAC](./000-processo-terapeutico/030-ec-eac.mdx) | Acompanhamento da Adesão às Intervenções Terapêuticas |
+| [EC-ERF](./000-processo-terapeutico/040-ec-erf.mdx) | Acompanhamento da Resposta às Intervenções Terapêuticas |
 
 ### Monitoramento Clínico
 
