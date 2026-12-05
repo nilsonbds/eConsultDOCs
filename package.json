@@ -11,7 +11,11 @@
     "clear": "docusaurus clear",
     "serve": "docusaurus serve --port 3001",
     "write-translations": "docusaurus write-translations",
-    "write-heading-ids": "docusaurus write-heading-ids"
+    "write-heading-ids": "docusaurus write-heading-ids",
+    "prebuild": "node scripts/ensure-sitemap-git-history.cjs",
+    "postbuild": "npm run test:sitemap && npm run verify:sitemap",
+    "test:sitemap": "node --test scripts/sitemap.test.cjs",
+    "verify:sitemap": "node scripts/verify-sitemap.cjs"
   },
   "dependencies": {
     "@docusaurus/core": "^3.9.2",
