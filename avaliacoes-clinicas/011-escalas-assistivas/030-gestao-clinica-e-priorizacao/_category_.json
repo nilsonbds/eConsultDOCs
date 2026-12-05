@@ -1,9 +1,9 @@
 {
-  "label": "Gestão Clínica e Priorização",
+  "label": "Contexto Clínico e Planejamento do Cuidado",
   "position": 30,
   "link": {
     "slug": "/escalas/gestao-clinica-e-priorizacao",
     "type": "generated-index",
-    "description": "Recursos para organizar informações contextuais relacionadas à complexidade do acompanhamento e às necessidades de atenção, sem classificação automática de prioridade clínica."
+    "description": "Recursos para organizar observações sobre circunstâncias, demandas, necessidades de cuidado, apoios e planejamento compartilhado, sem classificação automática de prioridade ou urgência."
   }
 }
