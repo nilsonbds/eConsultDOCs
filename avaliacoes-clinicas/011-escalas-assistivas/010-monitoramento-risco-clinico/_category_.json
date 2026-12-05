@@ -1,9 +1,9 @@
 {
-  "label": "Monitoramento e Risco Clínico",
+  "label": "Monitoramento Clínico",
   "position": 10,
   "link": {
     "slug": "/escalas/monitoramento-e-risco-clinico",
     "type": "generated-index",
-    "description": "Escalas assistivas destinadas ao monitoramento contínuo de indicadores clínicos, fatores de risco, vulnerabilidades e necessidades de atenção ampliada ao longo do acompanhamento."
+    "description": "Recursos voltados ao registro de situações relacionadas à continuidade do acompanhamento e à reflexão sobre a direção clínica, sem pretensão de predição de risco."
   }
 }
