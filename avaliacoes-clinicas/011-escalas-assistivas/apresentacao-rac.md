@@ -51,7 +51,7 @@ Cada recurso deve apresentar referências pertinentes ao tema abordado, distingu
 | Finalidade | Organizar observações contextualizadas | Avaliar ou mensurar características psicológicas conforme finalidade do teste |
 | Estrutura | Eixos temáticos e itens de observação | Estrutura definida por desenvolvimento e estudos técnicos |
 | Respostas | Descrições de situações abordadas | Respostas e procedimentos conforme manual |
-| Valores numéricos | Códigos operacionais para organização dos registros, quando utilizados | Escores interpretados conforme evidências, normas e manual aplicáveis |
+| Valores numéricos | Códigos operacionais para acompanhar os registros das percepções e observações profissionais, quando utilizados | Escores interpretados conforme evidências, normas e manual aplicáveis |
 | Interpretação | Descritiva, sem classificação clínica automatizada | Conforme fundamentação técnica e condições de uso |
 | Validação | Não reivindicada para os RAC | Evidências exigidas pelas normas aplicáveis |
 | Enquadramento | Depende da natureza e do funcionamento efetivos do recurso | Uso profissional privativo e sujeito às exigências do CFP/SATEPSI |
@@ -83,9 +83,9 @@ A periodicidade é definida pelo profissional, de acordo com a necessidade clín
 
 ## Interpretação e acompanhamento longitudinal
 
-Os valores numéricos utilizados pelo sistema são operacionais. Médias, diferenças e gráficos não constituem medidas psicológicas nem demonstram isoladamente melhora, piora, gravidade, capacidade ou risco.
+**A finalidade da pontuação dos RAC é acompanhar longitudinalmente a evolução dos registros das percepções e observações do profissional, e não medir a evolução clínica da pessoa atendida.** Os valores de 0 a 4, as médias operacionais por eixo e os gráficos sintetizam os registros de situações concretas, relatos e observações contextualizadas. Não constituem medidas psicológicas nem demonstram isoladamente melhora, piora, estabilidade clínica, gravidade, capacidade ou risco.
 
-Quando a interface genérica exibir uma indicação automática de evolução, ela deve ser entendida apenas como variação dos códigos registrados, não como conclusão clínica.
+Qualquer indicação numérica de evolução dos registros refere-se exclusivamente à variação dos códigos das percepções e observações registradas. Não deve ser rotulada ou interpretada como melhora, piora ou estabilidade clínica da pessoa atendida.
 
 A análise deve privilegiar o conteúdo das observações e o contexto em que foram realizadas.
 
@@ -127,7 +127,7 @@ A biblioteca reúne 13 recursos, organizados em quatro categorias. Consulte a do
 | [EC-EFC](./020-processos-clinicos/030-ec-efc.mdx) | Acompanhamento de Perspectivas e Adaptações no Cotidiano |
 | [EC-EAF](./020-processos-clinicos/040-ec-eaf.mdx) | Acompanhamento da Autonomia Funcional |
 
-### Gestão Clínica e Priorização
+### Contexto Clínico e Planejamento do Cuidado
 
 | Recurso | Tema |
 | --- | --- |
@@ -146,7 +146,7 @@ Este documento não reivindica aprovação pelo SATEPSI. Havendo dúvida quanto 
 
 ### É possível acompanhar registros ao longo do tempo?
 
-Sim. A organização longitudinal dos registros auxilia a reflexão, mas não estabelece, isoladamente, evidência de mudança clínica.
+Sim. As pontuações acompanham a evolução dos registros das percepções e observações profissionais. A organização longitudinal auxilia a reflexão, mas não mede a evolução clínica da pessoa atendida nem estabelece, isoladamente, evidência de mudança clínica.
 
 ### Os RAC substituem instrumentos validados?
 
