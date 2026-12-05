@@ -115,8 +115,8 @@ A biblioteca reúne 13 recursos, organizados em quatro categorias. Consulte a do
 
 | Recurso | Tema |
 | --- | --- |
-| [EC-ERA](./010-monitoramento-risco-clinico/010-ec-era.mdx) | Continuidade do acompanhamento e risco de abandono |
-| [EC-EDC](./010-monitoramento-risco-clinico/030-ec-edc.mdx) | Direção clínica |
+| [EC-ERA](./010-monitoramento-risco-clinico/010-ec-era.mdx) | Acompanhamento da Continuidade Terapêutica |
+| [EC-EDC](./010-monitoramento-risco-clinico/030-ec-edc.mdx) | Acompanhamento da Evolução Clínica |
 
 ### Processos Clínicos
 
