@@ -131,8 +131,8 @@ A biblioteca reúne 13 recursos, organizados em quatro categorias. Consulte a do
 
 | Recurso | Tema |
 | --- | --- |
-| [EC-ECO](./030-gestao-clinica-e-priorizacao/010-ec-eco.mdx) | Complexidade do caso |
-| [EC-EPC](./030-gestao-clinica-e-priorizacao/020-ec-epc.mdx) | Prioridade clínica |
+| [EC-ECO](./030-gestao-clinica-e-priorizacao/010-ec-eco.mdx) | Acompanhamento do Contexto e das Demandas Clínicas |
+| [EC-EPC](./030-gestao-clinica-e-priorizacao/020-ec-epc.mdx) | Acompanhamento das Necessidades de Cuidado |
 
 ## Perguntas frequentes
 
