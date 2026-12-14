@@ -35,12 +35,17 @@ Os demais dados podem ser preenchidos posteriormente.
 
 ### 2. Agende o primeiro atendimento
 
-1. Abra a **Agenda** e escolha a data desejada.
-2. Clique em **Agendar atendimento**.
-3. Selecione a pessoa atendida e informe o horário, a modalidade (presencial ou remoto) e o valor, quando aplicável.
-4. Confirme o agendamento.
+1. Abra a aba **Atendimentos** no cadastro da pessoa atendida.
+2. Clique em **Agendar atendimento** (ícone +).
+3. Selecione a data e indique o horário, a modalidade (presencial ou remoto) e o valor, quando aplicável.
+4. Confirme o agendamento se este estiver disponível.
 
-[Veja como agendar um atendimento](/docs/funcionalidades/atendimentos/interacao-navegacao).
+<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
+  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/individual/agendamento.mp4" type="video/mp4" />
+  Seu navegador não suporta vídeo.
+</video>
+
+[Veja mais sobre atendimentos](/docs/funcionalidades/atendimentos/interacao-navegacao).
 
 **Pronto!** Seu primeiro atendimento aparece na agenda. Você poderá criar agendamentos recorrentes mais tarde.
 
@@ -52,18 +57,18 @@ Quando a sessão realmente acontecer:
 2. Abra a edição do atendimento no cartão.
 3. Informe a situação **Realizado** e salve. Se a sessão não ocorreu, registre a situação correspondente.
 
-[Veja as ações do cartão de atendimento](/docs/funcionalidades/atendimentos/card-atendimentos).
+[Veja as ações do cartão de atendimento](/docs/funcionalidades/atendimentos/modalidade-confirmacao-realizacao).
 
-**Pronto!** O atendimento está registrado no histórico.
+**Pronto!** A realização do atendimento está registrado no histórico.
 
 ### 4. Registre a evolução clínica
 
-1. No cartão do atendimento, abra **Anotações Clínicas** e clique em **Incluir**.
+1. No cartão do atendimento, abra **Anotações Clínicas** (ícone ![Anotações Clínicas](../../../static/img/prints/buttons/btn-anotacoes.png)) e clique em **Incluir**.
 2. Escolha o formato **Texto livre** ou **SOAP** (Subjetivo, Objetivo, Avaliação e Plano).
 3. Registre os relatos, as observações, as intervenções realizadas e os próximos passos. 
 4. Revise e clique em **Salvar anotação clínica**. Mantenha o compartilhamento desmarcado se não houver indicação para disponibilizar o conteúdo.
 
-Se desejar, use também os **Marcadores Clínicos** do atendimento para organizar engajamento, risco e prioridades clínicas. Você pode registrar a evolução manualmente, sem precisar de IA.
+Se desejar, use também os **Marcadores Clínicos** (ícone ![Marcadores Clínicos](../../../static/img/prints/marcadores-clinicos/008.png)) do atendimento para organizar engajamento, risco e prioridades clínicas. Você pode registrar a evolução manualmente, sem precisar de IA.
 
 **Veja como utilizar os marcadores clínicos e as anotações:**
 
