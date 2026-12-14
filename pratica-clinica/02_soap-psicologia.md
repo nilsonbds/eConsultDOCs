@@ -1,7 +1,7 @@
 ---
 id: 02_soap-psicologia
-title: "SOAP na Psicologia: Exemplos Práticos para Terapia Individual, Casal, Família e Grupo"
-description: "Veja exemplos de SOAP na psicologia para terapia individual, casal, família e grupos terapêuticos. Entenda como utilizar SOAP na prática clínica e sua relação com prontuário e evolução psicológica."
+title: "Método SOAP na Psicologia: O Que É e Como Aplicar"
+description: "Entenda o significado de S, O, A e P, como aplicar o método SOAP na psicologia e como relacionar registros de sessão ao acompanhamento longitudinal."
 slug: "/soap-psicologia"
 sidebar_position: 2
 ---
@@ -26,6 +26,8 @@ Talvez esteja se perguntando:
 Você não está sozinho.
 
 Essas são algumas das dúvidas mais comuns entre psicólogos que desejam estruturar seus registros clínicos de forma mais organizada, consistente e clinicamente útil.
+
+Este guia explica o método SOAP, seu raciocínio clínico e sua aplicação no acompanhamento terapêutico. Se você procura um formulário de referência para preencher, consulte também o [modelo SOAP para copiar, com exemplos de sessão](https://econsult.app.br/soap-psicologia-exemplo).
 
 Nesta página você encontrará:
 

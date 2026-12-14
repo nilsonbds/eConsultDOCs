@@ -1,14 +1,15 @@
 ---
 
 slug: anotacoes-clinicas-com-ia
-title: "Anotações clínicas com IA: ética, ciência e segurança"
+title: "Anotações Clínicas com IA: Como Utilizar com Ética e Segurança"
 authors: [eConsultTeam]
 tags: [psicologia, tecnologia, ia, lgpd, etica, prontuario]
-description: "Por que a maioria dos sistemas de mercado erra no uso da IA em anotações clínicas e como o eConsult traz um modelo moderno, seguro e cientificamente embasado."
+description: "Veja como usar IA para organizar rascunhos clínicos, revisar registros SOAP e reduzir exposição de informações sem delegar a responsabilidade profissional."
 date: 2025-10-02
 image: "https://documents.econsult.app.br/images/blog/anotacoes-clinicas-com-ia.png"
 
 ---
+
 import BrowserOnly from '@docusaurus/BrowserOnly';
 import Comments from '@site/src/components/Comments';
 
@@ -20,134 +21,58 @@ import Comments from '@site/src/components/Comments';
   />
 </div>
 
-# 🚫 O problema dos sistemas atuais  
-
-As **anotações clínicas** — registros feitos sessão a sessão pelo psicólogo (ex.: SOAP, PPR) — são parte essencial do acompanhamento terapêutico. Embora não sejam o prontuário completo, possuem o **mesmo peso ético e legal**, já que contêm **dados sensíveis de saúde** e informações que podem identificar o paciente. Para entender a importância de um registro completo e seguro, veja nosso artigo sobre [prontuário eletrônico na psicologia](/blog/prontuario).  
+A inteligência artificial generativa pode auxiliar na organização de anotações clínicas escritas pelo psicólogo. O resultado deve ser tratado como uma sugestão de redação, nunca como comprovação do que ocorreu durante a sessão.
 
 <!-- truncate -->
 
-Se você ainda não utiliza um sistema estruturado para organizar essas informações, isso pode impactar diretamente sua prática clínica.
+## Como organizar uma anotação clínica com IA?
 
-👉 Entenda como escolher a melhor solução na prática:
-[melhor sistema para psicólogos](/blog/melhor-sistema-para-psicologos)
+1. Registre os fatos e observações pertinentes ao atendimento.
+2. Defina o formato desejado e o propósito do texto.
+3. Avalie se o tratamento das informações pela ferramenta é adequado, necessário e autorizado.
+4. Confira cada afirmação gerada, corrigindo erros ou excluindo informações não sustentadas.
+5. Finalize o registro somente depois de verificar sua pertinência e fidelidade.
 
-A integração da IA em sistemas de prontuários eletrônicos é promissora, mas exige uma implementação cuidadosa para não incorrer em riscos. É fundamental que o psicólogo esteja atento a algumas **armadilhas técnicas e éticas comuns** que podem surgir: 
+SOAP e PPR são possibilidades de organização de registros, não modelos universalmente exigidos pelo CFP.
 
-- **Risco de Exposição de Dados**: Implementações que enviam o conteúdo das sessões diretamente para serviços de IA genéricos, sem uma camada de anonimização prévia, podem violar o sigilo profissional ao expor dados identificáveis.
+## Exemplo fictício de revisão
 
-- **Falta de Padronização Científica**: A ausência de uma estruturação baseada em modelos validados (como SOAP ou PPR) pode resultar em anotações inconsistentes e de menor valor clínico e científico.
+Considere uma nota escrita pelo profissional: a pessoa relata preocupação com uma reunião; informa que conseguiu preparar os tópicos previamente; foi combinado retomar essa experiência na próxima sessão.
 
-- **Ambiguidade sobre o Papel da IA**: É crucial que a ferramenta deixe claro que a IA atua como uma assistente de organização e resumo, e não como um substituto para o julgamento clínico do profissional, que é soberano e insubstituível.
-Essas falhas expõem o psicólogo a **riscos éticos e jurídicos** (Código de Ética Profissional do Psicólogo, CFP 2005; LGPD, Lei 13.709/2018).  
+Um rascunho assistido pode separar o relato, os fatos observados, a avaliação e o plano. Se a ferramenta acrescentar um diagnóstico de ansiedade, uma técnica que não foi realizada ou melhora clínica não observada, esses elementos devem ser excluídos.
 
----
+O texto final precisa corresponder ao registro efetivo. Consulte os [exemplos de SOAP](https://econsult.app.br/soap-psicologia-exemplo) e os [sete erros comuns no registro SOAP](/blog/erros-soap-psicologia).
 
-## 🔎 Veja um exemplo prático de SOAP
+## Anonimização e pseudonimização não são equivalentes
 
-Se você quiser ver na prática como estruturar um registro SOAP de forma clara e consistente:
+A substituição de nomes e outros identificadores por marcadores pode reduzir a exposição de informações. Quando existe uma forma de recuperar a associação original, a técnica é reversível e deve ser tratada com as cautelas pertinentes à pseudonimização.
 
-👉 https://econsult.app.br/soap-psicologia-exemplo
+Mesmo sem nomes, uma combinação de informações raras sobre profissão, localização, acontecimentos ou relações familiares pode permitir a reidentificação. Não presuma que a remoção automática de identificadores torna os dados anônimos nos termos da LGPD.
 
----
+## O que verificar sobre o serviço de IA
 
-## O que um sistema moderno deve fazer  
+- Finalidade e necessidade do processamento.
+- Dados transmitidos e possibilidade de reidentificação.
+- Retenção, compartilhamento e eventual uso para treinamento.
+- Permissões, segurança e responsabilidades dos agentes envolvidos.
+- Possibilidade de revisar e rejeitar o conteúdo antes da finalização.
 
-Para alinhar-se à ética profissional e às boas práticas de documentação clínica, um sistema moderno precisa aplicar:  
+## A proposta do eConsult
 
-1. **Anonimização**: substituição automática de dados identificáveis (nome, cidade, empresa) por placeholders, como `[NOME1]` ou `[CIDADE1]`.  
-    
-:::note
-### Funcionalidades de anonimização
+O eConsult oferece recursos de apoio à escrita e à organização de registros clínicos, conforme o plano e a configuração de IA. Sua documentação descreve mecanismos de redução de identificadores antes do processamento externo, quando aplicáveis.
 
-    - *Regex (expressões regulares)*: técnica de programação que detecta padrões no texto (ex.: nomes próprios).  
-    - *NER (Named Entity Recognition)*: Identifica entidades básicas no texto, ou seja, palavras ou expressões que representam algo específico. Exemplos típicos que essas libs detectam:
-        - Nomes próprios → “João”, “Maria”, “Dr. Carlos”.
-        - Locais → “São Paulo”, “Hospital Santa Casa”.
-        - Datas → “12 de março”, “ontem”, “2022”.
-        - Números → “35 anos”, “dois filhos”.
-        - Organizações → “Fiat”, “Prefeitura de Belo Horizonte”.  
-    - *Placeholder*: marcador temporário usado para proteger a identidade.
-:::  
+Esses mecanismos são camadas de proteção, não garantias de anonimato absoluto. O profissional deve avaliar as condições do serviço configurado e revisar o resultado antes de incorporá-lo ao prontuário. A redação assistida não depende de transcrever integralmente a sessão.
 
-2. **Envio seguro à IA**: a IA só processa o texto anonimizado, nunca o dado real.  
+## Referências
 
-3. **Desanonimização**: processo inverso, em que os dados originais são recolocados pelo próprio sistema antes de apresentar ao psicólogo.  
+- Conselho Federal de Psicologia. [Inteligência Artificial na Psicologia: guia para uma prática ética e responsável](https://site.cfp.org.br/publicacao/inteligencia-artificial-na-psicologia-guia-para-uma-pratica-etica-e-responsavel/).
+- Conselho Federal de Psicologia. [Código de Ética Profissional](https://transparencia.cfp.org.br/crp08/legislacao/codigo-de-etica/).
+- ANPD. [Guia orientativo sobre segurança da informação](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte).
+- Brasil. [Lei Geral de Proteção de Dados Pessoais](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm).
 
-4. **Padronização científica**: estruturação em modelos reconhecidos como **SOAP (Subjective, Objective, Assessment, Plan)** ou **PPR (Prontuário Psicológico Resumido, CFP/2018)**.  
-
-5. **Revisão obrigatória**: nada é salvo automaticamente; o psicólogo revisa e valida o texto.  
-
-Essas práticas garantem conformidade com a **LGPD** (princípio da minimização de dados) e preservam a **autonomia técnica do psicólogo**. Além disso, um sistema que adota essas práticas contribui para um [cuidado longitudinal na psicologia](/blog/cuidado-longitudinal-psicologia) mais eficaz, permitindo o acompanhamento da evolução do paciente ao longo do tempo.  
+Veja também [como manter os registros clínicos em dia](/blog/registros-clinicos-psicologia).
 
 ---
-
-## A proposta do eConsult  
-
-O **eConsult** já nasce com essa visão moderna:  
-
-✔️ Captura o que o psicólogo escreve de forma livre.  
-✔️ Estrutura automaticamente em formatos como **SOAP** ou **PPR**.  
-✔️ **Anonimiza** dados sensíveis antes de enviar à IA.  
-✔️ Organiza o texto em linguagem clara e padronizada.  
-✔️ **Desanonimiza** os dados de volta no resultado, sem expor sigilo.  
-✔️ Exige **revisão e validação final** do psicólogo.  
-
-![Processo de envio e recebimento de dados a IA](/img/blog/misc/fluxo-ia.png)
-
-👉 Esse mesmo processo é aplicado tanto nas **anotações clínicas de cada sessão** quanto no **prontuário completo**. 
-
-:::note
-### Limitações da Anonimização
-
-Embora a anonimização por substituição de entidades (nomes, locais, etc.) seja uma camada de proteção essencial, é importante ter a consciência de que nenhum método é 100% infalível em todos os cenários. Teoricamente, a combinação de múltiplos dados, mesmo que anônimos, poderia levar à **reidentificação** de um indivíduo por inferência.
-
-Cientes disso, uma plataforma robusta deve adotar uma abordagem de "**defesa em profundidade**". No eConsult, isso significa que, além da anonimização, garantimos que:
-
-1. A comunicação com a IA ocorre em um canal criptografado e seguro.
-
-1. Os dados enviados para a IA não são armazenados ou utilizados para treinar modelos de terceiros.
-
-1. O psicólogo permanece sempre no controle, com a revisão e validação final sendo uma etapa obrigatória.
-
-Essa abordagem multicamadas minimiza o risco a um nível residual, garantindo que a segurança e a ética não dependam de um único ponto de falha.
-:::
-
-Assim, o eConsult entrega:  
-- **Produtividade**: menos tempo com burocracia, mais foco no paciente.  
-- **Autoridade científica**: uso de estruturas validadas como SOAP e PPR.  
-- **Ética profissional**: sigilo preservado e respeito ao Código de Ética.  
-- **Segurança jurídica**: conformidade com a LGPD.  
-
----
-
-A tecnologia pode apoiar a prática clínica — desde que seja utilizada com estrutura e responsabilidade.
-
-Se você busca um sistema que otimiza suas anotações e apoia a evolução clínica dos seus pacientes:
-
-👉 [Conheça o melhor sistema para psicólogos](/blog/melhor-sistema-para-psicologos)
-
----
-
-## 📚 Referências  
-
-- Conselho Federal de Psicologia (2005). *Código de Ética Profissional do Psicólogo.*  
-- CFP (2018). *Resolução nº 01/2018: dispõe sobre documentos produzidos pelo psicólogo.*  
-- Brasil (2018). *Lei nº 13.709 – Lei Geral de Proteção de Dados (LGPD).*  
-- Dolin, R. H. et al. (2010). HL7 Clinical Document Architecture. *Journal of the American Medical Informatics Association.*  
-- Gkoulalas-Divanis, A., Loukides, G., Sun, J. (2014). Publishing data from electronic health records while preserving privacy. *Journal of Biomedical Informatics.*  
-
-
----
-
-## 🚀 Organize sua prática clínica de forma estruturada
-
-Se você sente que está sobrecarregado ou com dificuldade para acompanhar seus pacientes ao longo do tempo, o problema pode não ser esforço — mas falta de estrutura.
-
-👉 Veja como um sistema pode transformar sua prática:
-[sistema para psicólogos](/blog/melhor-sistema-para-psicologos)
-
----
-
 
 <BrowserOnly>
   {() => <Comments postId="anotacoes-clinicas-com-ia" />}
