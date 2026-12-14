@@ -1,402 +1,223 @@
 ---
 sidebar_position: 3
+title: "Exemplo Completo de Prontuário para Grupo Terapêutico"
+sidebar_label: "Grupo terapêutico"
 ---
 
-# Exemplo Completo de Prontuário para Grupo Terapêutico
+# Guia expresso — Grupo terapêutico
 
-🚀 Dos participantes ao prontuário final do grupo.
+Aprenda a organizar seu primeiro atendimento em grupo no eConsult, do cadastro ao registro da evolução clínica. Siga os passos na ordem, no seu ritmo.
 
-Este guia foi criado para ajudar você a começar a utilizar o eConsult em atendimentos de grupos terapêuticos de forma prática, organizada e com acompanhamento clínico longitudinal.
+**Já está com o eConsult aberto?** Vamos começar pelo cadastro. Não é necessário configurar sua conta ou utilizar todos os recursos agora.
 
-✨ Diferente de sistemas tradicionais, no eConsult o grupo terapêutico possui uma estrutura clínica própria — permitindo acompanhar tanto a dinâmica coletiva do grupo quanto a evolução longitudinal de cada participante.
+[**Abrir eConsult**](https://econsult.app.br/home)
 
-O grupo terapêutico possui:
-- acompanhamento próprio
-- evolução relacional própria
-- indicadores específicos
-- prontuário longitudinal da relação
-- registros individuais integrados ao contexto do casal
+## Comece agora
 
-Você não precisa configurar tudo agora.
+### 1. Cadastre os participantes do grupo
 
-O mais importante é começar a utilizar o sistema na prática.
+1. Acesse **Pessoas Atendidas** e clique no botão de inclusão (+).
+2. Na aba **Geral**, selecione **Psicoterapia Individual** em **Tipo de Atendimento** e informe o **Nome Completo**.
+3. Clique em **Incluir**.
+4. Repita para cada participante que ainda não esteja cadastrado.
 
-⏱️ Em poucos minutos você já consegue:
+Os demais dados podem ser preenchidos posteriormente. Se alguém já possui cadastro, reutilize-o.
 
-- cadastrar os participantes do grupo
-- estruturar o grupo terapêutico
-- organizar a agenda
-- registrar atendimentos em grupo
-- acompanhar evoluções clínicas coletivas e individuais
-- iniciar o prontuário do grupo
-
----
-
-## 🔐 Como acessar o eConsult
-
-Para acessar o eConsult:
-
-👉 [eConsult - econsult.app.br](https://econsult.app.br/home)
-
-Depois:
-
-1. Clique em **Entrar**
-2. Informe seu email e senha
-3. Acesse sua conta
-
----
-
-## 📲 Instale o app no seu dispositivo
-
-Você pode instalar o eConsult no celular, tablet ou computador para acessar a plataforma com mais rapidez no dia a dia clínico.
-
-### Como instalar
-
-1. Acesse o painel principal do eConsult
-2. Clique em **Instalar APP**
-3. Siga as instruções exibidas no dispositivo
-
----
-
-## ⚙️ Complete as informações da sua conta
-
-Antes de começar, recomendamos complementar os dados da sua conta.
-
-Isso ajuda a preparar funcionalidades importantes como:
-
-- agenda
-- documentos
-- teleatendimento
-- financeiro
-- relatórios
-
-Você poderá configurar:
-
-- dados profissionais e pessoais
-- endereços
-- foto de perfil
-- logotipo do consultório
-
-##### 🎞️ Vídeo rápido
-
-- acessando a conta
-- abrindo “Dados Gerais”
-- salvando as informações
-- cadastrando um endereço
-
-<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
-  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/conta.mp4" type="video/mp4" />
-  Seu navegador não suporta vídeo.
-</video>
-
-<a href="/docs/conta" target="_blank" rel="noopener noreferrer">
-  👉 Veja mais detalhes sobre configurações de conta
-</a>
-
----
-
-# 🚀 Sua jornada inicial com atendimentos de grupos terapêuticos
-
-## 1. Cadastre os participantes do grupo
-
-No eConsult, cada participante do grupo possui seu próprio cadastro individual.
-
-Isso permite:
-
-- manter histórico individual
-- preservar informações específicas de cada participante
-- acompanhar presença, engajamento e evolução individual
-- estruturar acompanhamentos clínicos mais completos
-- possibilitar futuras integrações clínicas e documentais
-
-##### 🎞️ Vídeo rápido
-
-- cadastrando os participantes do grupo
+**Veja como fazer:**
 
 <video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
   <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/pacientes.mp4" type="video/mp4" />
   Seu navegador não suporta vídeo.
 </video>
 
-:::note
-Você não precisa preencher todas as informações neste momento.
+[Mais detalhes sobre o cadastro](/docs/clientes-grupos).
 
-Basta cadastrar os dados principais para começar a utilizar o sistema rapidamente.
-:::
+**Pronto!** Os participantes estão cadastrados e podem ser vinculados.
 
----
+### 2. Cadastre o grupo
 
-## 2. Cadastre o grupo terapêutico
+1. Em **Pessoas Atendidas**, clique novamente no botão de inclusão (+).
+2. Escolha **Psicoterapia em Grupo** em **Tipo de Atendimento** e dê um nome ao grupo.
+3. Clique em **Incluir** para salvar.
+4. Abra a aba **Membros do Grupo**. Selecione um membro e clique no botão de inclusão; repita para os demais.
 
-Depois de cadastrar os participantes individualmente, você poderá criar o contexto clínico do grupo terapêutico.
-
-✨ No eConsult, o grupo possui um acompanhamento próprio — permitindo registrar sessões, evoluções, marcadores clínicos e prontuário longitudinal do processo grupal.
-
-Você poderá:
-
-- vincular os participantes do grupo
-- definir o contexto do atendimento
-- estruturar o acompanhamento coletivo
-- registrar objetivos terapêuticos do grupo
-- iniciar a trajetória clínica grupal
-
-##### 🎞️ Vídeo rápido
-
-- criando o cadastro do grupo
-- vinculando participantes
+**Veja como fazer:**
 
 <video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
   <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/grupo-terapeutico.mp4" type="video/mp4" />
   Seu navegador não suporta vídeo.
 </video>
 
-<a href="/docs/clientes-grupos" target="_blank" rel="noopener noreferrer">
-  👉 Veja mais detalhes sobre cadastro de grupos terapêuticos
-</a>
+**Pronto!** Agora você tem um cadastro coletivo próprio, com os participantes vinculados.
 
----
+### 3. Agende o primeiro atendimento
 
-## 3. Organize a agenda do mês para o grupo
+1. Abra a **Agenda** e escolha a data desejada.
+2. Clique em **Agendar atendimento**.
+3. Selecione o grupo (o cadastro coletivo, não um dos participantes) e informe o horário, a modalidade (presencial ou remoto) e o valor, quando aplicável.
+4. Confirme o agendamento.
 
-Utilize os agendamentos múltiplos para organizar rapidamente a rotina terapêutica do grupo no mês.
+[Veja como agendar um atendimento](/docs/funcionalidades/atendimentos/interacao-navegacao).
 
-Você poderá:
+**Pronto!** Seu primeiro atendimento aparece na agenda. Você poderá criar agendamentos recorrentes mais tarde.
 
-- criar sessões recorrentes
-- organizar a agenda mensal
-- visualizar disponibilidade
-- acompanhar frequência dos encontros
+### 4. Registre o atendimento realizado
 
-##### 🎞️ Vídeo rápido
+Quando a sessão realmente acontecer:
 
-- criando múltiplos agendamentos
-- organizando sessões recorrentes
+1. Localize o atendimento na agenda, na data correspondente.
+2. Abra a edição do atendimento no cartão.
+3. Informe a situação **Realizado** e salve. Se a sessão não ocorreu, registre a situação correspondente.
+4. No cartão do atendimento, acesse **Informe de Presença** e registre as presenças e ausências dos participantes.
 
-<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
-  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/agendamento-de-multiplos-atendimentos.mp4" type="video/mp4" />
-  Seu navegador não suporta vídeo.
-</video>
+[Veja as ações do cartão de atendimento](/docs/funcionalidades/atendimentos/card-atendimentos). Consulte também o [informe de presença](/docs/funcionalidades/atendimentos/presenca-pagamentos).
 
-<a href="/docs/atendimentos" target="_blank" rel="noopener noreferrer">
-  👉 Mais detalhes sobre agenda/atendimentos
-</a>
+**Pronto!** O atendimento está registrado no histórico.
 
----
+### 5. Registre a evolução clínica
 
-## 4. Acompanhe as próximas ações no painel Situações de Atendimento
+1. No cartão do atendimento, abra **Anotações Clínicas** e clique em **Incluir**.
+2. Escolha o formato **Texto livre** ou **SOAP** (Subjetivo, Objetivo, Avaliação e Plano).
+3. Registre a dinâmica grupal, as intervenções realizadas e os próximos passos. Mantenha as informações individuais sensíveis separadas do registro coletivo, conforme a pertinência clínica.
+4. Revise e clique em **Salvar anotação clínica**. Mantenha o compartilhamento desmarcado se não houver indicação para disponibilizar o conteúdo.
 
-O painel **Situações de Atendimento** funciona como um centro de acompanhamento da sua rotina clínica.
+Se desejar, use também os **Marcadores Clínicos** do atendimento para organizar engajamento, risco e aspectos da dinâmica grupal. Você pode registrar a evolução manualmente, sem precisar de IA.
 
-Nele você poderá acompanhar:
-
-- atendimentos pendentes
-- confirmações
-- pagamentos
-- registros pendentes
-- grupos sem novo agendamento
-- tarefas clínicas importantes
-- pendências relacionadas aos participantes do grupo
-
-##### 🎞️ Vídeo rápido
-
-- explorando o painel situações de atendimento
-
-<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
-  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/situacoes-de-atendimento-clinico.mp4" type="video/mp4" />
-  Seu navegador não suporta vídeo.
-</video>
-
-<a href="/docs/situacoes-atendimento" target="_blank" rel="noopener noreferrer">
-  👉 Mais detalhes sobre situações de atendimento
-</a>
-
----
-
-## 5. Registre a evolução clínica com marcadores clínicos
-
-Após cada sessão, registre a evolução clínica do grupo utilizando marcadores clínicos.
-
-Você poderá acompanhar aspectos como:
-
-- coesão grupal
-- participação coletiva
-- engajamento dos participantes
-- comunicação entre membros
-- alianças, tensões e padrões relacionais
-- evolução terapêutica do grupo
-- prioridades clínicas
-- momentos de crise, reorganização ou estabilização
-
-✨ O eConsult permite estruturar tanto a percepção clínica do grupo quanto observações relacionadas aos participantes individualmente.
-
-##### 🎞️ Vídeo rápido
-
-- registrando evolução clínica
-- utilizando marcadores clínicos
+**Veja como utilizar os marcadores clínicos e as anotações:**
 
 <video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
   <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/anotacoes-clinicas-com-marcadores-clinicos.mp4" type="video/mp4" />
   Seu navegador não suporta vídeo.
 </video>
 
-<a href="/docs/funcionalidades/atendimentos/marcadores-clinicos" target="_blank" rel="noopener noreferrer">
-  👉 Mais detalhes sobre marcadores clínicos
-</a>
+[Anotações Clínicas](/docs/funcionalidades/atendimentos/anotacoes) · [Marcadores Clínicos](/docs/funcionalidades/atendimentos/marcadores-clinicos).
 
----
+**Pronto!** Você registrou sua primeira evolução clínica no eConsult.
 
+### 6. Conheça seu prontuário
 
-## 6. Explore o panorama, indicadores e atendimentos
+1. Volte a **Pessoas Atendidas** e abra o cadastro correspondente ao atendimento coletivo.
+2. Acesse a aba **Prontuários**.
+3. Explore a estrutura do prontuário e, quando necessário, inicie a elaboração de um registro para o período clínico desejado.
 
-Após cadastrar o grupo e seus participantes, acompanhe como o eConsult organiza automaticamente as informações clínicas, administrativas e financeiras relacionadas ao acompanhamento.
+O prontuário é construído progressivamente. Não é necessário finalizar ou publicar um prontuário completo depois da primeira sessão.
 
-Você poderá visualizar:
-
-- indicadores financeiros
-- movimentações administrativas
-- visão geral da operação clínica
-- indicadores de acompanhamento
-- atendimentos do grupo
-- atendimentos individuais dos participantes
-- histórico de participação e presença
-- evolução coletiva do grupo terapêutico
-
-##### 🎞️ Vídeo rápido
-
-- explorando o painel de resultados
-- explorando atendimentos do grupo
-- explorando atendimentos dos participantes
-
-<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
-  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/resultados.mp4" type="video/mp4" />
-  Seu navegador não suporta vídeo.
-</video>
-
-<a href="/docs/funcionalidades/clientes-grupos/cadastro/aba-resultados" target="_blank" rel="noopener noreferrer">
-  👉 Mais detalhes sobre resultados do grupo terapêutico
-</a>
-
----
-
-
-
-## 7. Acompanhe a evolução do grupo no painel longitudinal
-
-Utilize o acompanhamento longitudinal para visualizar:
-
-- mudanças na dinâmica grupal
-- evolução da coesão do grupo
-- participação dos membros ao longo do tempo
-- tendências terapêuticas
-- recorrências relacionais
-- momentos de melhora, crise ou manutenção
-- leitura clínica integrada do processo grupal
-
-##### 🎞️ Vídeo rápido
-
-- acompanhando evolução longitudinal do grupo terapêutico
-
-<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
-  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/acompanhamento-clinico-longitudinal.mp4" type="video/mp4" />
-  Seu navegador não suporta vídeo.
-</video>
-
-<a href="/docs/acompanhamento-inteligente-do-paciente" target="_blank" rel="noopener noreferrer">
-  👉 Mais sobre visão longitudinal
-</a>
-
----
-
-## 8. Inicie o prontuário do grupo terapêutico
-
-Depois de registrar os primeiros atendimentos, inicie o prontuário longitudinal do grupo.
-
-Você poderá:
-
-- consolidar evoluções clínicas
-- estruturar registros SOAP
-- organizar histórico compartilhado
-- acompanhar o processo terapêutico grupal
-- preservar registros relevantes dos participantes envolvidos
-
-##### 🎞️ Vídeo rápido
-
-- registrando SOAP
-- explorando prontuário do grupo
+**Veja como organizar o prontuário:**
 
 <video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
   <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/prontuario-eletronico.mp4" type="video/mp4" />
   Seu navegador não suporta vídeo.
 </video>
 
-✨ No eConsult, o prontuário é construído progressivamente ao longo do acompanhamento clínico.
+[Mais detalhes sobre prontuários](/docs/funcionalidades/clientes-grupos/cadastro/aba-prontuario).
 
-As evoluções, marcadores clínicos e registros vão sendo incorporados automaticamente ao histórico longitudinal do grupo terapêutico.
+## Seus primeiros passos
 
-<a href="/docs/funcionalidades/clientes-grupos/cadastro/aba-prontuario" target="_blank" rel="noopener noreferrer">
-  👉 Mais detalhes sobre prontuário
-</a>
+Marque as etapas à medida que você as concluir:
 
----
+<ul style={{ listStyle: 'none', paddingLeft: 0, lineHeight: 2 }}>
+  <li><label><input type="checkbox" /> Cadastrei os participantes do grupo.</label></li>
+  <li><label><input type="checkbox" /> Criei o cadastro coletivo e vinculei seus membros.</label></li>
+  <li><label><input type="checkbox" /> Agendei meu primeiro atendimento.</label></li>
+  <li><label><input type="checkbox" /> Registrei a realização do atendimento. Registrei também as presenças.</label></li>
+  <li><label><input type="checkbox" /> Salvei minha primeira evolução clínica.</label></li>
+  <li><label><input type="checkbox" /> Conheci a estrutura do prontuário.</label></li>
+</ul>
 
-## 9. Finalize e publique o prontuário do grupo
+<small>Checklist de apoio para esta leitura. As marcações não são salvas na sua conta.</small>
 
-Ao longo do acompanhamento, você poderá consolidar e publicar recortes clínicos importantes do prontuário do grupo terapêutico.
+:::tip Você já começou!
 
-Ao finalizar:
+Com o primeiro atendimento e sua evolução registrados, o eConsult já começa a organizar o histórico da sua prática clínica. Continue registrando cada sessão e explore os outros recursos conforme precisar.
 
-- o histórico é consolidado
-- o período clínico fica estruturado
-- o prontuário passa a compor oficialmente o acompanhamento
-- o conteúdo poderá ser compartilhado, se autorizado
+:::
 
-##### 🎞️ Vídeo rápido
+<a className="button button--primary" href="https://econsult.app.br/home">Voltar ao eConsult</a>
 
-- finalizando prontuário
-- publicando recorte clínico
-- compartilhando prontuário
+## Evolua com o eConsult
+
+Os recursos abaixo são complementares. Explore-os quando fizerem sentido para sua rotina.
+
+<details>
+<summary>Agendamentos recorrentes</summary>
+
+Organize as próximas sessões de uma só vez por meio dos agendamentos múltiplos.
+
+<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
+  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/agendamento-de-multiplos-atendimentos.mp4" type="video/mp4" />
+  Seu navegador não suporta vídeo.
+</video>
+
+[Saiba mais sobre atendimentos](/docs/atendimentos).
+
+</details>
+
+<details>
+<summary>Situações de Atendimento</summary>
+
+Acompanhe confirmações, registros pendentes, pagamentos e necessidades de novos agendamentos.
+
+<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
+  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/situacoes-de-atendimento-clinico.mp4" type="video/mp4" />
+  Seu navegador não suporta vídeo.
+</video>
+
+[Saiba mais sobre Situações de Atendimento](/docs/situacoes-atendimento).
+
+</details>
+
+<details>
+<summary>Insights e Resultados</summary>
+
+Conforme você registra atendimentos, explore os Insights do consultório e consulte os resultados administrativos, financeiros e de acompanhamento disponíveis. No início, alguns indicadores podem ainda não ter dados suficientes.
+
+<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
+  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/resultados.mp4" type="video/mp4" />
+  Seu navegador não suporta vídeo.
+</video>
+
+[Saiba mais sobre resultados](/docs/funcionalidades/clientes-grupos/cadastro/aba-resultados).
+
+</details>
+
+<details>
+<summary>Acompanhamento longitudinal</summary>
+
+Com registros de várias sessões, consulte a evolução clínica do grupo ao longo do tempo. Os indicadores apoiam a análise profissional e dependem dos dados disponíveis.
+
+<video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
+  <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/acompanhamento-clinico-longitudinal.mp4" type="video/mp4" />
+  Seu navegador não suporta vídeo.
+</video>
+
+[Saiba mais sobre acompanhamento longitudinal](/docs/acompanhamento-inteligente-do-paciente).
+
+</details>
+
+<details>
+<summary>Finalização do prontuário e compartilhamento</summary>
+
+Quando houver um período clínico a consolidar, revise e finalize o prontuário. A publicação de um registro não exige compartilhamento com a pessoa atendida. Utilize o Portal Relacional apenas quando o recurso estiver disponível no seu plano e o conteúdo, os destinatários e as permissões forem adequados ao sigilo profissional.
 
 <video controls preload="metadata" poster="/img/thumbs/video-tutorial.jpg" style={{ borderRadius: '30px', margin: '1.5rem 0', maxHeight: '670px', maxWidth: '100%', border: '1px solid whitesmoke', boxShadow: '0 10px 30px rgba(15, 23, 42, 0.10)', overflow: 'hidden', background: '#fff', cursor: 'pointer' }}>
   <source src="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/videos/grupo/prontuario-finalizado.mp4" type="video/mp4" />
   Seu navegador não suporta vídeo.
 </video>
 
-⚠️ Ao publicar, você poderá definir se o prontuário será:
+</details>
 
-- 🔒 Privado
-- 🌐 Público: Compartilhado no portal relacional
+## Exemplo de prontuário psicológico em PDF
 
----
+Veja o prontuário fictício de **Grupo Terapêutico Reconstruindo Caminhos**, criado exclusivamente para fins demonstrativos. O exemplo ilustra como os registros podem ser organizados ao longo do acompanhamento; não é um modelo obrigatório de documentação clínica.
 
-:::tip Dica importante
+<a href="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/prontuarys/pdf/prontuario-grupo-exemplo.pdf" target="_blank" rel="noopener noreferrer">Baixar prontuário fictício em PDF</a>
 
-Você não precisa configurar tudo no primeiro dia.
+## Outros guias expressos
 
-O mais importante é:
+- [Atendimento individual](./00_primeiros-passos-individual.md)
+- [Atendimento de casal](./01_primeiros-passos-casal.md)
+- [Atendimento familiar](./02_primeiros-passos-familia.md)
 
-✔ começar a utilizar  
-✔ registrar os atendimentos  
-✔ acompanhar a evolução clínica do grupo  
-✔ observar também a participação individual dos membros  
-✔ explorar os painéis aos poucos  
-:::
+Se precisar ajustar seus dados profissionais ou instalar o aplicativo, consulte a [documentação da conta](/docs/conta) e as orientações disponíveis no eConsult. Essas configurações não são pré-requisitos para os passos deste guia.
 
----
-
-## 📄 Veja o prontuário fictício do Grupo Terapêutico "Reconstruindo Caminhos"
-
-Para demonstrar o resultado final da jornada apresentada neste guia, disponibilizamos um exemplo fictício de prontuário gerado pelo eConsult.
-
-O documento abaixo acompanha o caso fictício do **Grupo Terapêutico Reconstruindo Caminhos**, construído ao longo das etapas apresentadas nesta demonstração prática.
-
-Neste material, você poderá visualizar como as informações registradas durante os atendimentos são organizadas em um documento final em PDF, pronto para impressão, arquivamento ou apresentação conforme a finalidade profissional.
-
-:::note Caso fictício
-O Grupo Terapêutico Reconstruindo Caminhos e seus integrantes são fictícios criados exclusivamente para fins demonstrativos.
-:::
-
-<a href="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/prontuarys/pdf/prontuario-grupo-exemplo.pdf" target="_blank" rel="noopener noreferrer">
-  📥 Baixar prontuário fictício em PDF
-</a>
-
----
+Ainda não possui uma conta? [Conheça o eConsult](https://econsult.app.br/home).
