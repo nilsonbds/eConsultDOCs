@@ -395,7 +395,7 @@ Neste material, você poderá visualizar como as informações registradas duran
 O Grupo Terapêutico Reconstruindo Caminhos e seus integrantes são fictícios criados exclusivamente para fins demonstrativos.
 :::
 
-<a href="/pdf/prontuario-grupo-exemplo.pdf" target="_blank" rel="noopener noreferrer">
+<a href="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/prontuarys/pdf/prontuario-grupo-exemplo.pdf" target="_blank" rel="noopener noreferrer">
   📥 Baixar prontuário fictício em PDF
 </a>
 

@@ -389,7 +389,7 @@ Neste material, você poderá visualizar como as informações registradas duran
 Família Oliveira é uma família fictícia criada exclusivamente para fins demonstrativos.
 :::
 
-<a href="/pdf/prontuario-familia-exemplo.pdf" target="_blank" rel="noopener noreferrer">
+<a href="https://pub-ff830c3079564210a0ad51dbbcb377e3.r2.dev/prontuarys/pdf/prontuario-familia-exemplo.pdf" target="_blank" rel="noopener noreferrer">
   📥 Baixar prontuário fictício em PDF
 </a>
 
